@@ -1,0 +1,5 @@
+output/
+remotion/node_modules/
+remotion/dist-scripts/
+remotion/public/static/
+*.DS_Store

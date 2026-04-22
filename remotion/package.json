@@ -1,0 +1,29 @@
+{
+  "name": "whiteboard-animation-pipeline",
+  "version": "1.0.0",
+  "description": "Remotion whiteboard animation pipeline — qualification demo",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render",
+    "render": "npx ts-node --project tsconfig.scripts.json scripts/render.ts",
+    "batch": "npx ts-node --project tsconfig.scripts.json scripts/batchRender.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "opentype.js": "^1.3.4",
+    "p-queue": "^7.4.1",
+    "remotion": "4.0.290",
+    "simplex-noise": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/opentype.js": "^1.3.8",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
